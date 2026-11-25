@@ -58,17 +58,17 @@ The sample checks cover one-shot termination, all scenarios, exit codes, output 
 
 ## Stable Packages
 
-The package ID and assembly name are `BlackThunder.UniTest`; the next package version is `0.4.0`. Consumers upgrading from `0.3.0` should review the breaking changes in the [changelog](CHANGELOG.md).
+The package ID and assembly name are `BlackThunder.UniTest`; the current package version is `0.4.3`. Consumers upgrading from `0.3.0` should review the breaking changes in the [changelog](CHANGELOG.md).
 
 After verification, commit the source before preparing a stable distribution package with provenance:
 
 ```powershell
 $sourceCommit = git rev-parse HEAD
 dotnet pack csharp/src/BlackThunder.UniTest/BlackThunder.UniTest.csproj --configuration Release -o artifacts/packages -p:RepositoryCommit=$sourceCommit
-Get-FileHash artifacts/packages/BlackThunder.UniTest.0.4.0.nupkg -Algorithm SHA256
+Get-FileHash artifacts/packages/BlackThunder.UniTest.0.4.3.nupkg -Algorithm SHA256
 ```
 
-An uncommitted development package is a verification artifact, not a stable release. Keep validated release packages in the consuming repository's `packages` directory, register its local feed, and pin `Version="[0.4.0]"`. Record the version, source commit, SHA-256, and verification results. Never overwrite an existing release at the same version. Public NuGet publishing is not part of this workflow.
+An uncommitted development package is a verification artifact, not a stable release. Keep validated release packages in the consuming repository's `packages` directory, register its local feed, and pin `Version="[0.4.3]"`. Record the version, source commit, SHA-256, and verification results. Never overwrite an existing release at the same version. Public NuGet publishing is not part of this workflow.
 
 ## Changes and Pull Requests
 

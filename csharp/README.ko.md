@@ -18,7 +18,7 @@ UniTest는 모델의 상태와 가능한 동작을 조합해 테스트 경로를
 
 라이브러리는 `netstandard2.1`을 대상으로 하며 외부 런타임 패키지 의존성이 없다. 저장소의 빌드·테스트·샘플 실행에는 .NET 10 SDK가 필요하다. 모든 프로젝트는 C# 9를 사용한다.
 
-소비 프로젝트는 검증된 `BlackThunder.UniTest.0.4.0.nupkg`를 자신의 `packages` 폴더에 보관한다. 아래 내용을 저장소 루트 `NuGet.config`에 넣고 패키지를 추가한다. 배포 방식은 저장소에 보관하는 로컬 패키지이며 공개 NuGet 피드에는 게시하지 않는다.
+소비 프로젝트는 검증된 `BlackThunder.UniTest.0.4.3.nupkg`를 자신의 `packages` 폴더에 보관한다. 아래 내용을 저장소 루트 `NuGet.config`에 넣고 패키지를 추가한다. 배포 방식은 저장소에 보관하는 로컬 패키지이며 공개 NuGet 피드에는 게시하지 않는다.
 
 ```xml
 <?xml version="1.0" encoding="utf-8"?>
@@ -32,7 +32,7 @@ UniTest는 모델의 상태와 가능한 동작을 조합해 테스트 경로를
 ```
 
 ```powershell
-dotnet add package BlackThunder.UniTest --version "[0.4.0]"
+dotnet add package BlackThunder.UniTest --version "[0.4.3]"
 ```
 
 패키지 ID, 네임스페이스와 DLL 이름은 각각 `BlackThunder.UniTest`, `BlackThunder.UniTest`, `BlackThunder.UniTest.dll`이다. DLL을 직접 사용하는 호스트에는 `lib/netstandard2.1`의 DLL을 전달한다.

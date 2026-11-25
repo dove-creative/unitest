@@ -18,7 +18,7 @@ Define the actions and expected results for each state instead of listing every 
 
 The library targets `netstandard2.1` and has no external runtime package dependencies. Building, testing, and running samples in this repository requires the .NET 10 SDK. All projects use C# 9.
 
-Keep the validated `BlackThunder.UniTest.0.4.0.nupkg` in the consuming repository's `packages` directory. Add the following root `NuGet.config`, then add the package. Packages are distributed through repository-local files and are not published to a public NuGet feed.
+Keep the validated `BlackThunder.UniTest.0.4.3.nupkg` in the consuming repository's `packages` directory. Add the following root `NuGet.config`, then add the package. Packages are distributed through repository-local files and are not published to a public NuGet feed.
 
 ```xml
 <?xml version="1.0" encoding="utf-8"?>
@@ -32,7 +32,7 @@ Keep the validated `BlackThunder.UniTest.0.4.0.nupkg` in the consuming repositor
 ```
 
 ```powershell
-dotnet add package BlackThunder.UniTest --version "[0.4.0]"
+dotnet add package BlackThunder.UniTest --version "[0.4.3]"
 ```
 
 The package ID, namespace, and DLL name are `BlackThunder.UniTest`, `BlackThunder.UniTest`, and `BlackThunder.UniTest.dll`, respectively. Hosts that load DLLs directly use the DLL under `lib/netstandard2.1`.

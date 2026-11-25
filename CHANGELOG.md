@@ -4,9 +4,12 @@ This file records public changes to UniTest.
 
 The format follows Keep a Changelog, and version numbers follow Semantic Versioning.
 
-## [Unreleased]
+## [0.4.3] - 2026-11-25
 
 ### Changed
+
+- Integrate the public API hardening branch into main and assign a unique C# package version for repository-local consumers. The latest source and shared conventions are included without overwriting the earlier 0.4.0, 0.4.1, or 0.4.2 distributions.
+- Validate this dependency refresh with Release builds and static package checks only; automated tests and public package publication are excluded by request.
 
 - Split the repository into independent C# and TypeScript implementations. TypeScript supports Node.js and browsers and ships as `@blackthunder/unitest`.
 - **Breaking (seeded paths):** hash original UTF-16 code units without uppercasing and order candidates by ordinal ID, with generation order for ties. C# and TypeScript now select the same continuous path for the same deterministic scenario and seed. Existing seeds can select a different path after upgrading.
