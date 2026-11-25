@@ -10,7 +10,7 @@ The root [AGENTS.md](AGENTS.md) follows the shared [AGENTS template](blackthunde
 git submodule update --init --recursive
 ```
 
-Use the [C# convention](blackthunder-conventions/conventions/02.%20dove%20CSharp%20Convention.md), [C# platform guidance](blackthunder-conventions/instructions/플랫폼%20기준%20-%20CSharp.md), and the instructions relevant to the task. Documentation follows the [documentation convention](blackthunder-conventions/conventions/01.%20dove%20Documentation%20Convention.md) and [Markdown format](blackthunder-conventions/instructions/문서%20양식.md). Review shared changes before advancing the submodule commit; keep UniTest-specific material in this repository.
+Use the [C# convention](blackthunder-conventions/conventions/02.%20dove%20CSharp%20Convention.md), [C# platform guidance](blackthunder-conventions/instructions/플랫폼%20기준%20-%20CSharp.md), the [C-family convention](blackthunder-conventions/conventions/02.%20dove%20CF%20Convention.md) for TypeScript, and the instructions relevant to the task. Documentation follows the [documentation convention](blackthunder-conventions/conventions/01.%20dove%20Documentation%20Convention.md) and [Markdown format](blackthunder-conventions/instructions/문서%20양식.md). Review shared changes before advancing the submodule commit; keep UniTest-specific material in this repository.
 
 ## Development Environment
 
